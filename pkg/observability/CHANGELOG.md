@@ -1,5 +1,11 @@
 # observability
 
+## 2.4.5
+
+### Patch Changes
+
+- b49019d: set the `catalog.cattle.io/certified` chart annotation explicitly so the extension card does not get the Third-Party tag
+
 ## 2.4.4
 
 ### Patch Changes
